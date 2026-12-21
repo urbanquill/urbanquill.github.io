@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://classicdocumentation.atlassian.net/wiki/spaces/sitemap.xml
-Sitemap: https://classicdocumentation.atlassian.net/wiki/spaces/sitemap.rss
-Sitemap: https://classicdocumentation.atlassian.net/wiki/spaces/sitemap.atom
+Sitemap: https://urbanquill.github.io/sitemap.xml
